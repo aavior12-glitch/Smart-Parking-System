@@ -1,0 +1,8 @@
+Cars: 10
+Motorcycles: 5
+Trucks: 3
+Motorcycle plate1 2024 11 15 00 00 00
+Car plate2 2024 11 15 08 30 00
+Truck plate1 2024 11 15 10 00 00
+Truck plate2 2024 11 14 23 30 30
+Truck plate3 2024 11 13 21 00 00
